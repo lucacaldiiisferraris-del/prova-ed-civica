@@ -2,35 +2,42 @@
 #include <string.h>
 
 int main() {
-    // Dichiarazione con spazio sufficiente per la concatenazione
-    char saluto[30] = "Hello";
-    char destinatario[] = " World!";
-    char copiaa[30]; 
-    // sono alessio, e c'è l'ho fatts !!!!!!!!
-        //e lui sacrifica la regina, scacco matto‼‼‼‼‼‼‼‼‼‼
-    
+    int Operando1;
+    int Operando2;
+    int scelta;
+    int resto;
+    printf("inserisci il primo operande");
+    scanf("%d", Operando1);
+    printf("inserisci il secondo operande");
+    scanf("%d", Operando2);
+    printf("---menu---\nscegli cosa fare\n1)addizzione\n2)sottrazione\n3)moltiplicazione\n4)divisione");
+    scanf("%d", scelta);
 
-    
+    switch(scelta){
 
-    // 1. Concatenazione (aggiunge destinatario in fondo a saluto)
-    strcat(saluto, destinatario);
-    printf("Stringa unita: %s\n", saluto); // Output: Hello World!
+        case 1:
+        Operando1= Operando1+Operando2;
+        printf("Il risultato è: %d", Operando1);
+        break;
 
-    // 2. Lunghezza della stringa (escluso il terminatore \0)
-    printf("Lunghezza: %zu caratteri\n", strlen(saluto)); // Output: 12
+        case 2:
+        Operando1= Operando1-Operando2;
+        printf("Il risultato è: %d", Operando1);
+        break;
 
-    // 3. Modifica diretta di un singolo carattere tramite indice
-    saluto[0] = 'h'; // Cambia 'H' in 'h'
-    printf("Modificata: %s\n", saluto); // Output: hello World!
-printf("salve\n");
-    // 4. Copia di una stringa in un'altra variabile
-    strcpy(copia, saluto);
+        case 3:
+        Operando1= Operando1*Operando2;
+        printf("Il risultato è: %d", Operando1);
+        break;
 
-    // 5. Confronto tra stringhe (restituisce 0 se sono identiche)
-    if (strcmp(saluto, copia) == 0) {
-        printf("Le due stringhe sono uguali.\n");
+        case 4:
+        resto= Operando1%Operando2
+        Operando1= Operando1/Operando2;
+        printf("Il risultato è: %d\nil resto è: %d", Operando1, resto);
+        break;
+
+        default:
+        printf("seleziona un numero da 1 a 4 per favore!");
+        break;
     }
-    printf("il professore caldi è bravo");
-    return 0;
 }
-
