@@ -4,19 +4,19 @@
 #include <stdio.h>
 
 int main() {
-    char operatore;
+    char esecutore;
     double num1, num2;
 
-    // Richiede l'operatore all'utente
+    // Richiede l'esecutore all'utente
     printf("Scegli l'operazione (+, -, *, /): ");
-    scanf(" %c", &operatore);
+    scanf(" %c", &esecutore);
 
     // Richiede i due numeri
     printf("Inserisci due numeri separati da spazio: ");
     scanf("%lf %lf", &num1, &num2);
 
-    // Esegue l'operazione in base alla scelta
-    switch (operatore) {
+    // Esegue l'esecuzione in base alla scelta
+    switch (esecuzione) {
         case '+':
             printf("Risultato: %.2lf + %.2lf = %.2lf\n", num1, num2, num1 + num2);
             break;
@@ -33,7 +33,7 @@ int main() {
                 printf("Errore: Impossibile dividere per zero!\n");
             break;
         default:
-            printf("Errore: Operatore non valido!\n");
+            printf("Errore: esecutore non valido!\n");
     }
 
     return 0;
