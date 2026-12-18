@@ -9,7 +9,11 @@ int main() {
     // sono alessio, e c'è l'ho fatts !!!!!!!!
         //e lui sacrifica la regina, scacco matto‼‼‼‼‼‼‼‼‼‼
     
-
+kndfnkfdkndfkdfjgfvjnfjiefjhidihfvefbhjwdjefbhfvjndefjihufbhj csmowjihfgfbvdcsmlwe8eru
+ciao
+    ciao
+    ciaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociaociao HEHEHEHEHEHHEHEH
+    
     
 
     // 1. Concatenazione (aggiunge destinatario in fondo a saluto)
